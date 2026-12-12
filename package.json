@@ -1,0 +1,15 @@
+{
+  "name": "flatline",
+  "version": "1.0.0",
+  "description": "A Raft consensus simulator you can break: kill the leader, cut the network, and watch the servers agree again.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "npx --yes serve .",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
